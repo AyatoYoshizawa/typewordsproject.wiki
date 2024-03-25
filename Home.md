@@ -7,7 +7,7 @@ user ||--o{word: ""
 user ||--o{group: ""
 user ||--o{lesson: ""
 word ||--o{lesson: ""
-group ||--|{word: ""
+group ||--o{word: ""
 
 user {
   int id PK
