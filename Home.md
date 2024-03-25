@@ -3,11 +3,11 @@
 ```mermaid
 erDiagram
 
-user ||--||word: ""
-word ||--||group: ""
-user ||--||group: ""
+user ||--o{word: ""
+user ||--o{group: ""
 user ||--o{lesson: ""
 word ||--o{lesson: ""
+group ||--|{word: ""
 
 user {
   int id PK
